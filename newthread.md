@@ -5,7 +5,7 @@
 subject string 帖子标题
 message string 帖子正文
 fid int 论坛id
-formhash string formhash，具体值从其他接口中获取
+formhash string formhash，具体值可在用户登录时获取
 ```
 ###Response【发表成功】
 ```json
