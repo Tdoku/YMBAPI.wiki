@@ -8,7 +8,7 @@
 * 发表回复
 * 编辑回复
 * 删除回复
-* 收藏列表
+* 收藏列表 [myfavthread](myfavthread)
 * 添加收藏
 * 删除收藏
 * 个人中心  [login](login)
