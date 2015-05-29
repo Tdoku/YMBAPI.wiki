@@ -1,7 +1,7 @@
 * 热门  [hotthread](hotthread)
 * 版块列表  [forumindex](forumindex)
-* 论坛帖子列表
-* 帖子详情
+* 论坛帖子列表  [forumdisplay](forumdisplay)
+* 帖子详情  [viewthread](viewthread)
 * 发表主题
 * 编辑帖子
 * 删除帖子
