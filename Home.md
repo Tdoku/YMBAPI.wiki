@@ -11,7 +11,7 @@
 * 收藏列表 [myfavthread](myfavthread)
 * 添加收藏
 * 删除收藏
-* 个人中心  [login](login)
+* 个人中心  [个人信息](个人信息)
 * 用户登录  [login](login)
 * 附近的人
 * 附近的人 更新设置
