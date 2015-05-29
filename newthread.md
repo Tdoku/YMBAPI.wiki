@@ -29,7 +29,7 @@ formhash string formhash，具体值从其他接口中获取
             "newprompt": "1",
             "newmypost": "0"
         },
-        "tid": "3", //发表失败时tid=帖子id
+        "tid": "3", //发表成功时tid=帖子id
         "pid": "5"
     },
     "Message": {
