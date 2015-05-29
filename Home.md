@@ -2,7 +2,7 @@
 * 版块列表  [forumindex](forumindex)
 * 论坛帖子列表  [forumdisplay](forumdisplay)
 * 帖子详情  [viewthread](viewthread)
-* 发表主题
+* 发表主题  [newthread](newthread)
 * 编辑帖子
 * 删除帖子
 * 发表回复
