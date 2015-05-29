@@ -5,7 +5,7 @@
 * 发表主题  [newthread](newthread)
 * 编辑帖子
 * 删除帖子
-* 发表回复
+* 发表回复  [sendreply](sendreply)
 * 编辑回复
 * 删除回复
 * 收藏列表 [myfavthread](myfavthread)
