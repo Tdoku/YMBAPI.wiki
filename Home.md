@@ -1,5 +1,5 @@
-* 热门
-* 版块列表
+* 热门  [hotthread](hotthread)
+* 版块列表  [forumnav](forumnav)
 * 论坛帖子列表
 * 帖子详情
 * 发表主题
