@@ -5,7 +5,7 @@
 subject string 回复标题，可以不填
 message string 回复正文
 tid  帖子id
-formhash string formhash，具体值从其他接口中获取
+formhash string formhash，具体值可在用户登录时获取
 ```
 Response【发表成功】
 ```json
