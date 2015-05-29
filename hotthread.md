@@ -1,4 +1,5 @@
-### URL: api/mobile/index.php?mobile=no&version=1&module=hotthread
+#热门帖子
+## api/mobile/index.php?mobile=no&version=1&module=hotthread
 
 ###Request
 ```python
