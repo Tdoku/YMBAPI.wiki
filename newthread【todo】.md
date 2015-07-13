@@ -66,7 +66,7 @@ typeid int 分类id，部分论坛必填。具体见forumdisplay接口Variables-
         "pid": "0"
     },
     "Message": {      //发表失败提示
-        "messageval": "post_message_tooshort",
+        "messageval": "post_message_tooshort",  //"post_sm_isnull"="抱歉，您尚未输入标题或内容"
         "messagestr": "抱歉，您的帖子小于 10 个字符的限制"  //错误提示
     }
 }
