@@ -1,11 +1,13 @@
+@附件上传
 #发表主题
 ## api/mobile/index.php?mobile=no&version=1&module=newthread&topicsubmit=yes 
-###Request
+###Request请求参数（Method：POST）
 ```python
 subject string 帖子标题
 message string 帖子正文
 fid int 论坛id
-formhash string formhash，具体值可在用户登录时获取
+formhash string formhash，具体值在每个接口中都有返回
+typeid int 分类id，部分论坛必填。具体见forumdisplay接口Variables->threadtypes->required设定值
 ```
 ###Response【发表成功】
 ```json
@@ -32,7 +34,7 @@ formhash string formhash，具体值可在用户登录时获取
         "tid": "3", //发表成功时tid=帖子id
         "pid": "5"
     },
-    "Message": {
+    "Message": {    //发表成功提示
         "messageval": "post_newthread_succeed",
         "messagestr": "非常感谢，您的主题已发布，现在将转入主题页，请稍候……[ 点击这里转入主题列表 ]"
     }
@@ -63,7 +65,7 @@ formhash string formhash，具体值可在用户登录时获取
         "tid": null,  //发表失败时tid=null
         "pid": "0"
     },
-    "Message": {
+    "Message": {      //发表失败提示
         "messageval": "post_message_tooshort",
         "messagestr": "抱歉，您的帖子小于 10 个字符的限制"  //错误提示
     }
