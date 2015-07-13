@@ -1,4 +1,4 @@
-@todo：返回要统计总人数+分页；无返回结果时result=null(?)
+@todo：返回要统计总人数+分页+用户头像+个人简介；无返回结果时result=null(?)
 
 ###根据用户坐标返回附近的人 plugin.php?id=ymb_api&module=get&lat={lat}&lon={lon}
 
@@ -9,7 +9,41 @@ lon float 经度（必填）
 ```
 ###Response
 ```json
-
+{
+    "Version": null,
+    "Charset": "GBK",
+    "Variables": {
+        "cookiepre": "ood9_2132_",
+        "auth": "e3daqj0Xq4aUjXX5m9+zemDuRYZbN3e89TL5iBx+caMBakkDg3cwGo01+/eR/GPZrSxzp8q2eEuWP2FDjcSn",
+        "saltkey": "U5yrzT24",
+        "member_uid": "1",
+        "member_username": "admin",
+        "member_avatar": "http://localhost/dz32/uc_server/avatar.php?uid=1&size=small",
+        "groupid": "1",
+        "formhash": "e3e35319",
+        "ismoderator": null,
+        "readaccess": "200",
+        "notice": {
+            "newpush": "0",
+            "newpm": "0",
+            "newprompt": "0",
+            "newmypost": "0"
+        },
+        "error_status": "0",
+        "result": [
+            {
+                "uid": "123345",
+                "username": "定春",
+                "distance": "18.24 KM"
+            },
+            {
+                "uid": "223345",
+                "username": "神乐",
+                "distance": "38.59 KM"
+            }
+        ]
+    }
+}
 ```
 ###Response【错误提示】
 ```json
