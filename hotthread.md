@@ -1,3 +1,5 @@
+@此接口与目前论坛首页热点推荐数据不一致【toFix】
+
 #热门帖子
 ## api/mobile/index.php?mobile=no&version=1&module=hotthread
 
@@ -28,7 +30,7 @@
             "newprompt": "0",
             "newmypost": "0"
         },
-        "data": [
+        "data": [    //无数据时 data = null
             {
                 "tid": "2",
                 "fid": "2",
