@@ -1,8 +1,9 @@
 ###plugin.php?id=ymb_api&module=bloglist&blogid={blogid}
+###Request请求参数（Method：GET）
 ```python
 blogid int blogid（必填）
 ```
-
+###Response
 ```json
 {
     "Version": null,
