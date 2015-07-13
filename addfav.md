@@ -1,6 +1,7 @@
 ###收藏论坛 api/mobile/index.php?mobile=no&version=1&module=favforum&id=2&favoritesubmit=yes
 
-```python
+###Request请求参数（Method：POST）
+```java
 id int 论坛id（必填）
 formhash string formhash （必填）
 ```
