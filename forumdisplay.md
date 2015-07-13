@@ -18,7 +18,7 @@ tpp int 每页显示帖子数（默认=10）
         "saltkey": "Bpg09NWD",
         "member_uid": "0",      //未登录时 uid=0
         "member_username": "",
-        "member_avatar": "http://ceshi.yamibo.com/uc_server/data/avatar/000/00/00/00_avatar_small.jpg",
+        "member_avatar": "http://localhost/uc_server/data/avatar/000/00/00/00_avatar_small.jpg",
         "groupid": "7",
         "formhash": "56086378",
         "ismoderator": "0",  //是否管理员：1=是，0=否
@@ -36,7 +36,7 @@ tpp int 每页显示帖子数（默认=10）
         },
         "forum": {
             "fid": "33",    //帖子id
-            "rules": "【十周年】<br />\r\n<a href=\"http://www.yamibo.com/thread-214195-1-1.html\" target=\"_blank\"><img id=\"aimg_d897z\"  class=\"zoom\" src=\"http://ww4.sinaimg.cn/mw1024/628a267egw1ekt3sjq5szj20rq0c6ads.jpg\"   border=\"0\" alt=\"\" /></a><br />\r\n点图参与征集【名场面】活动<br />\r\n<br />\r\n<a href=\"http://www.yamibo.com/thread-212882-1-1.html\" target=\"_blank\">&gt;&gt;回顾十周年视频点此&lt;&lt;</a><br />\r\n<br />\r\n<a href=\"http://www.yamibo.com/thread-181470-1-1.html\" target=\"_blank\">【主流免費外鏈相冊推薦（內含有使用教程）】<br />\r\n水区不要使用附件传图片，请把宝贵空间留给更有意义的资源！</a><br />\r\n请大家管理好自己的帐号，设置高强度且便于记忆的密码！版规可以<a href=\"http://www.yamibo.com/thread-162019-1-1.html\" target=\"_blank\">点击这里</a>",    //版规，带html代码
+            "rules": "【十周年】<br />\r\n<a href=\"http://www.abc.com/thread-214195-1-1.html\" target=\"_blank\"><img id=\"aimg_d897z\"  class=\"zoom\" src=\"http://ww4.sinaimg.cn/mw1024/628a267egw1ekt3sjq5szj20rq0c6ads.jpg\"   border=\"0\" alt=\"\" /></a><br />\r\n点图参与征集【名场面】活动<br />\r\n<br />\r\n<a href=\"http://www.abc.com/thread-212882-1-1.html\" target=\"_blank\">&gt;&gt;回顾十周年视频点此&lt;&lt;</a><br />\r\n<br />\r\n<a href=\"http://www.abc.com/thread-181470-1-1.html\" target=\"_blank\">【主流免費外鏈相冊推薦（內含有使用教程）】<br />\r\n水区不要使用附件传图片，请把宝贵空间留给更有意义的资源！</a><br />\r\n请大家管理好自己的帐号，设置高强度且便于记忆的密码！版规可以<a href=\"http://www.abc.com/thread-162019-1-1.html\" target=\"_blank\">点击这里</a>",    //版规，带html代码
             "fup": "2",
             "name": "灌水區",     //板块名称
             "threads": "49508",  //板块总帖数
