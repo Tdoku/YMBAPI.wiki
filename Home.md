@@ -9,8 +9,8 @@
 * 编辑回复
 * 删除回复
 * 收藏列表 [myfavthread](myfavthread)
-* 添加收藏
-* 删除收藏
+* 添加收藏 [addfav](addfav)
+* 删除收藏 [delfav](delfav)
 * 个人中心  [个人信息](个人信息)
 * 用户登录  [login](login)
 * 附近的人  [nearby](nearby)
