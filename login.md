@@ -39,6 +39,7 @@ answer 安全问题答案
 ```
 
 ###Response【登录失败】
+```json
 {
     "Version": "1",
     "Charset": "GBK",
@@ -65,7 +66,10 @@ answer 安全问题答案
         "messagestr": "登录失败，您还可以尝试 4 次"    //登录失败提示
     }
 }
+```
+
 ###Response【错误次数过多】
+```json
 {
     "Version": "1",
     "Charset": "GBK",
@@ -92,6 +96,8 @@ answer 安全问题答案
         "messagestr": "密码错误次数过多，请 15 分钟后重新登录"
     }
 }
+```
+
 ###Response【登录前】
 ```json
 {
