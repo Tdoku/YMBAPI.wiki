@@ -14,7 +14,7 @@
     "Charset": "GBK",
     "Variables": {
         "cookiepre": "Dfw4_2132_",
-        "auth": "0389PC9mzKlMi+QSzidZczbdw9TxDi9rOdyLL5BUETFrzwTHT8rgo01PPdyHhQ2ZCCAhn0jFDao33ejGnlwn", 
+        "auth": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 
         "saltkey": "oBu5ztTI",
         "member_uid": "1",
         "member_username": "admin",
