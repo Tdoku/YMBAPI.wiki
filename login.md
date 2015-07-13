@@ -3,10 +3,10 @@
 
 ###Request 请求参数（Method：POST）
 ```python
-username  用户名
-password  密码
-questionid 安全问题
-answer 安全问题答案
+username  string 用户名
+password  string 密码
+questionid int 安全问题ID
+answer string 安全问题答案
 ```
 ###Response【登录成功】
 ```json
