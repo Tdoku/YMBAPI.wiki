@@ -1,4 +1,5 @@
 ###收藏论坛 api/mobile/index.php?mobile=no&version=1&module=favforum&favoritesubmit=yes
+###收藏帖子 api/mobile/index.php?mobile=no&version=1&module=favthread&favoritesubmit=yes
 
 ###Request请求参数（Method：POST）
 ```php
