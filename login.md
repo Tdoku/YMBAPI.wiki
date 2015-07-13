@@ -15,7 +15,7 @@ answer string 安全问题答案
     "Charset": "GBK",
     "Variables": {
         "cookiepre": "Dfw4_2132_",
-        "auth": "0ee8l87z34uNJbMCC/R13v9sxk1n7v6/VCe57cilyylJHuKunwYhzf9f/9sfxkFatu7RRI2oBhNjipJxvVVE", //未登录时为null
+        "auth": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", //未登录时为null
         "saltkey": "Pe8GwXHH",
         "member_uid": "1",  //用户uid
         "member_username": "admin",  //用户名
