@@ -3,8 +3,8 @@
 * 论坛帖子列表  [forumdisplay](forumdisplay)
 * 帖子详情  [viewthread](viewthread)
 * 发表主题  [newthread【todo】](newthread【todo】)
-* 编辑帖子
-* 删除帖子
+* 编辑帖子  [editpost](editpost)
+* 删除帖子  [delpost](delpost)
 * 发表回复  [sendreply](sendreply)
 * 编辑回复
 * 删除回复
