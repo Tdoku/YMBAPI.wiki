@@ -1,5 +1,8 @@
 #论坛帖子列表
-## api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}
+api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}
+
+##精华帖
+api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}**&filter=digest&digest=1**
 
 ###Request请求参数（Method：GET）
 ```python
