@@ -50,29 +50,29 @@ ppp int 每页显示帖子数
             "uploadhash": "4ff0e834b4434ca977fc949412f21a75"
         },
         "thread": {
-            "tid": "1",
-            "fid": "2",
-            "posttableid": "0",
-            "typeid": "0",
-            "sortid": "0",
-            "readperm": "0",
-            "price": "0",
-            "author": "admin",
-            "authorid": "1",
-            "subject": "post1",
+            "tid": "1",  //帖子id
+            "fid": "2",  //论坛id
+            "posttableid": "0", 
+            "typeid": "0",  //帖子分类id
+            "sortid": "0",  
+            "readperm": "0",  //阅读权限
+            "price": "0",    
+            "author": "admin",   //帖子作者
+            "authorid": "1",      //帖子作者uid
+            "subject": "post1",   //帖子标题
             "dateline": "1432565030",
-            "lastpost": "2015-5-29 22:32",
-            "lastposter": "admin",
-            "views": "2",
-            "replies": "2",
-            "displayorder": "0",
-            "highlight": "0",
+            "lastpost": "2015-5-29 22:32",  //最后回复时间
+            "lastposter": "admin",   //最后回复用户名
+            "views": "2",  //浏览数
+            "replies": "2",  //回复数
+            "displayorder": "0",  
+            "highlight": "0",  
             "digest": "0",
             "rate": "0",
             "special": "0",
-            "attachment": "0",
+            "attachment": "0",  //附件数
             "moderated": "0",
-            "closed": "0",
+            "closed": "0",  //是否已关闭。1=关闭，不允许回帖
             "stickreply": "0",
             "recommends": "0",
             "recommend_add": "0",
@@ -99,7 +99,7 @@ ppp int 每页显示帖子数
             "is_archived": "",
             "archiveid": "0",
             "subjectenc": "post1",
-            "short_subject": "post1",
+            "short_subject": "post1", //帖子标题（短）
             "recommendlevel": "0",
             "heatlevel": "0",
             "relay": "0"
@@ -107,21 +107,21 @@ ppp int 每页显示帖子数
         "fid": "2",
         "postlist": [
             {
-                "pid": "1",
-                "tid": "1",
-                "first": "1",
-                "author": "admin",
-                "authorid": "1",
-                "dateline": "4&nbsp;天前",
-                "message": "12323<br />\r\n23123123<br />\r\n3123123<br />\r\n<br />\r\n",
+                "pid": "1",  //postid
+                "tid": "1",  //帖子id
+                "first": "1",  //楼层
+                "author": "admin",  //作者用户名
+                "authorid": "1",  //作者uid
+                "dateline": "4&nbsp;天前",  //发表时间
+                "message": "12323<br />\r\n23123123<br />\r\n3123123<br />\r\n<br />\r\n",  //帖子内容
                 "anonymous": "0",
-                "attachment": "0",
+                "attachment": "0",  //附件数
                 "status": "0",
                 "username": "admin",
                 "adminid": "1",
                 "groupid": "1",
                 "memberstatus": "0",
-                "number": "1",
+                "number": "1",  //楼层
                 "dbdateline": "1432565030"
             },
             {
@@ -144,7 +144,7 @@ ppp int 每页显示帖子数
             }
         ],
         "imagelist": [ ],
-        "ppp": "2",
+        "ppp": "2",  // post per page
         "setting_rewriterule": null,
         "setting_rewritestatus": "",
         "forum_threadpay": "",
