@@ -1,3 +1,4 @@
+@需增加上传附件
 #发表回复
 ## api/mobile/index.php?mobile=no&version=1&module=sendreply&replysubmit=yes 
 ###Request
