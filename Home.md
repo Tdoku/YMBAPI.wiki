@@ -15,8 +15,8 @@
 
 * 消息列表 [PM列表](PM列表)
 * 交谈记录列表 [PM Detail](PM Detail)
-* 发PM [send_PM](send_PM)
-* 删除PM [del_PM](del_PM)
+* 发PM [发PM](发PM)
+* 删除PM [删除PM](删除PM)
 
 * 个人中心  [个人信息](个人信息)
 * 用户登录  [login](login)
