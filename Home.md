@@ -5,7 +5,7 @@
 * 帖子详情  [viewthread](viewthread)
 
 * 发表主题  [newthread【todo】](newthread【todo】)
-* 发表回复  [sendreply](sendreply)
+* 发表回复  [sendreply【toFix】](sendreply【toFix】)
 * 编辑帖子/ 编辑回复  [editpost【toFix】](editpost【toFix】)
 * 删除帖子/删除回复  [delpost](delpost)
 
