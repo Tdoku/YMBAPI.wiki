@@ -4,7 +4,7 @@
 * 论坛帖子列表  [forumdisplay](forumdisplay)
 * 帖子详情  [viewthread](viewthread)
 
-* 发表主题  [newthread【todo】](newthread【todo】)
+* 发表主题  [newthread【toFix】](newthread【toFix】)
 * 发表回复  [sendreply【toFix】](sendreply【toFix】)
 * 编辑帖子/ 编辑回复  [editpost【toFix】](editpost【toFix】)
 * 删除帖子/删除回复  [delpost](delpost)
