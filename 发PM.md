@@ -53,4 +53,8 @@ formhash	 string formhash
         "messageval": "message_bad_touid",
         "messagestr": "抱歉，用户不存在或被冻结，请检查用户uid是否正确"
     }
+    "Message": {  //PMid＝null
+        "messageval": "message_can_not_send_2",
+        "messagestr": "两次发送短消息太快，请稍候再发送"
+    }
 ```
