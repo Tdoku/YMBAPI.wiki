@@ -1,5 +1,5 @@
 #用户登录
-## api/mobile/index.php?mobile=no&version=1&module=login
+## api/mobile/index.php?mobile=no&version=1&module=login&loginsubmit=yes
 
 ###Request 请求参数（Method：POST）
 ```python
