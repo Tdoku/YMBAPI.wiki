@@ -1,4 +1,4 @@
-* 热门  [hotthread【toFix】](hotthread【toFix】)
+* 热门  [hotthread【toFix】](hotthread)
 
 * 版块列表  [forumindex](forumindex)
 * 论坛帖子列表  [forumdisplay](forumdisplay)
