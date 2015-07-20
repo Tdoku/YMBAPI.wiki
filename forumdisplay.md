@@ -1,14 +1,13 @@
 #论坛帖子列表
-api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}
+##index.php?version=1&module=forumdisplay
 
-##精华帖
-api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}**&filter=digest&digest=1**
-
-###Request请求参数（Method：GET）
-```python
+###Request请求参数（Method：POST）
+```php
 fid int 论坛id （必填）
 page int 页码 （默认=1）
 tpp int 每页显示帖子数（默认=10）
+filter string digest=精华/typeid=帖子分类
+typeid int 帖子分类id
 ```
 ###Response
 ```json
@@ -174,3 +173,13 @@ tpp int 每页显示帖子数（默认=10）
     }
 }
 ```
+
+Note:
+列表
+api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}
+
+精华
+api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}**&filter=digest&digest=1**
+
+分类浏览
+api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}**&filter=typeid&typeid={typeid}**
