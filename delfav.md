@@ -1,10 +1,14 @@
-###删除帖子收藏 api/mobile/index.php?mobile=no&version=1&module=favthread&op=delete&deletesubmit=yes
-###删除论坛收藏 api/mobile/index.php?mobile=no&version=1&module=favforum&op=delete&deletesubmit=yes
+#删除帖子收藏 
+## index.php?module=favthread
+
+#删除论坛收藏 
+## index.php?module=favforum
 
 ###Request请求参数（Method：POST）
 ```php
-favid int 收藏id
-formhash string formhash
+op string delete （必填）
+favid int 收藏id （必填）
+formhash string formhash （必填）
 ```
 
 ###Response
@@ -36,3 +40,14 @@ formhash string formhash
     }
 }
 ```
+
+```json[错误提示]
+    "Message": {
+        "messageval": "favorite_does_not_exist",
+        "messagestr": "抱歉，您指定的收藏不存在"
+    }
+```
+
+Note
+引用 api/mobile/index.php?mobile=no&version=1&module=favthread&op=delete&deletesubmit=yes
+引用 api/mobile/index.php?mobile=no&version=1&module=favforum&op=delete&deletesubmit=yes
