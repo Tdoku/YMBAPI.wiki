@@ -1,5 +1,5 @@
 #版块列表
-##index.php?version=1&module=forumindex
+##index.php?module=forumindex
 
 ###Request
 ```php
