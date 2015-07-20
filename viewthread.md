@@ -1,11 +1,11 @@
 #帖子详情
-## api/mobile/index.php?mobile=no&version=1&module=viewthread&submodule=checkpost&tid={tid}&ppp={pageSize}&page={page}
+##index.php?version=1&module=viewthread
 
-###Request
-```python
-tid int 帖子id
-page int 页码
-ppp int 每页显示帖子数
+###Request请求参数（Method：POST）
+```php
+tid int 帖子id （必填）
+page int 页码 （默认＝1）
+ppp int 每页显示帖子数 （默认＝10）
 ```
 ###Response
 ```json
@@ -161,3 +161,5 @@ ppp int 每页显示帖子数
     }
 }
 ```
+Note
+引用 api/mobile/index.php?mobile=no&version=1&module=viewthread&submodule=checkpost&tid={tid}&ppp={pageSize}&page={page}
