@@ -31,8 +31,8 @@ typeid int 分类id，部分论坛必填。具体见forumdisplay接口Variables-
             "newprompt": "1",
             "newmypost": "0"
         },
-        "tid": "3", //发表成功时tid=帖子id
-        "pid": "5"
+        "tid": "3", //发表成功时tid=帖子id；发表失败时tid=null
+        "pid": "5"  //发表成功时pid=postid；发表失败时pid=0
     },
     "Message": {    //发表成功提示
         "messageval": "post_newthread_succeed",
@@ -40,36 +40,20 @@ typeid int 分类id，部分论坛必填。具体见forumdisplay接口Variables-
     }
 }
 ```
-###Response【发表失败】
+###Response【发表失败提示 Message】
 ```json
-{
-    "Version": "1",
-    "Charset": "GBK",
-    "Variables": {
-        "cookiepre": "Dfw4_2132_",
-        "auth": "44408rOoOA0tVlpai/wVdNGF7P0vwxLgsEOVPE7cZldZBokL8CHmV+DIO89D3rZTI0sR+vF+0rkqVMmdhvH5",
-        "saltkey": "PQHFBDHv",
-        "member_uid": "2",
-        "member_username": "admin2",
-        "member_avatar": "http://localhost/discuz/uc_server/avatar.php?uid=2&size=small",
-        "groupid": "10",
-        "formhash": "a769d959",
-        "ismoderator": "0",
-        "readaccess": "10",
-        "notice": {
-            "newpush": "0",
-            "newpm": "0",
-            "newprompt": "1",
-            "newmypost": "0"
-        },
-        "tid": null,  //发表失败时tid=null
-        "pid": "0"
-    },
-    "Message": {      //发表失败提示
-        "messageval": "post_message_tooshort",  //"post_sm_isnull"="抱歉，您尚未输入标题或内容"
-        "messagestr": "抱歉，您的帖子小于 10 个字符的限制"  //错误提示
+    "Message": {
+        "messageval": "post_message_tooshort",
+        "messagestr": "抱歉，您的帖子小于 10 个字符的限制"
     }
-}
+    "Message": {
+        "messageval": "forum_nonexistence",
+        "messagestr": "抱歉，指定的版块不存在"
+    }
+    "Message": {
+        "messageval": "post_sm_isnull",
+        "messagestr": "抱歉，您尚未输入标题或内容"
+    }
 ```
 
 Note
