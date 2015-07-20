@@ -1,13 +1,19 @@
 * 热门  [hotthread【toFix】](hotthread)
 
+***
+
 * 版块列表  [forumindex](forumindex)
 * 论坛帖子列表  [forumdisplay](forumdisplay)
 * 帖子详情  [viewthread](viewthread)
+
+***
 
 * 发表主题  [newthread【toFix 附件参数，中文编码】](newthread)
 * 发表回复  [sendreply【toFix 附件参数，中文编码】](sendreply)
 * 编辑帖子/编辑回复  [modcp【toFix 附件参数，中文编码】](editpost)
 * 删除帖子/删除回复  [modcp/delete=1](delpost)
+
+***
 
 * 论坛收藏列表 [myfavforum](myfav)
 * 帖子收藏列表 [myfavthread](myfav)
@@ -16,14 +22,20 @@
 * 删除收藏论坛 [favforum](delfav)
 * 删除收藏帖子 [favthread](delfav)
 
+***
+
 * 个人消息列表 [mypm](pm)
 * 公共消息列表 [publicpm](pm)
 * 交谈记录列表 [PM Detail](PM Detail)
 * 发送消息 [sendpm【toFix中文编码】](sendpm)
 * 删除消息 [sendpm](deletepm)
 
+***
+
 * 个人中心  [profile](profile)
 * 用户登录  [login](login)
+
+***
 
 ###其他
 * 论坛表情列表 [smiley](smiley)
@@ -37,7 +49,7 @@
 * 我的帖子 todo
 * 我的回复 todo
 
-------------------------
+***
 
 * 附近的人  [nearby](nearby)
 * 附近的人 更新设置 [nb_setting](nbsetting)
