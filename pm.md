@@ -1,11 +1,14 @@
-#PM列表
-##个人消息 api/mobile/index.php?mobile=no&version=1&module=mypm&page={page}
-##公共消息 api/mobile/index.php?mobile=no&version=1&module=publicpm&page={page}
+#个人消息列表
+## index.php?module=mypm
 
-###Request
-```python
+#公共消息列表 
+## index.php?module=publicpm
+
+###Request请求参数（Method：POST）
+```php
 page int 页码（默认=1）
 ```
+
 ###Response【个人消息】
 ```json
 {
@@ -109,3 +112,7 @@ page int 页码（默认=1）
     }
 }
 ````
+
+Note
+引用 api/mobile/index.php?mobile=no&version=1&module=mypm&page={page}
+引用 api/mobile/index.php?mobile=no&version=1&module=publicpm&page={page}
