@@ -1,12 +1,11 @@
-#用户登录
-## api/mobile/index.php?mobile=no&version=1&module=login&loginsubmit=yes
-#New: index.php?version=1&module=login
+##用户登录 index.php?version=1&module=login
+
 ###Request 请求参数（Method：POST）
 ```python
 username  string 用户名
 password  string 密码
-questionid int 安全问题ID
-answer string 安全问题答案
+questionid int 安全问题ID (没有可不传）
+answer string 安全问题答案 (没有可不传）
 ```
 ###Response【登录成功】
 ```json
@@ -53,3 +52,6 @@ answer string 安全问题答案
         "messagestr": "密码错误次数过多，请 15 分钟后重新登录"
     }
 ```
+
+Note:
+引用 api/mobile/index.php?mobile=no&version=1&module=login&loginsubmit=yes
