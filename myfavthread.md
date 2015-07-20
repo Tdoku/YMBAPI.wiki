@@ -1,9 +1,10 @@
 #帖子收藏列表
-## api/mobile/index.php?mobile=no&version=1&module=myfavthread&page={page}
-## api/mobile/index.php?mobile=no&version=1&module=myfavforum&page={page}  //论坛收藏列表
-###Request请求参数（Method：GET）
+## index.php?module=myfavthread
+#论坛收藏列表
+## index.php?module=myfavforum
 
-```python
+###Request请求参数（Method：POST）
+```php
 page int 页码 （默认=1）
 ```
 ###Response
@@ -64,6 +65,37 @@ page int 页码 （默认=1）
         ],
         "perpage": "20",        //每页显示数，固定=20
         "count": "21"           //总记录数
+    }
+}
+```
+```json【未登录提示】
+{
+    "Version": "1",
+    "Charset": "GBK",
+    "Variables": {
+        "cookiepre": "ood9_2132_",
+        "auth": null,
+        "saltkey": "v40E0v80",
+        "member_uid": "0",
+        "member_username": "",
+        "member_avatar": "http://localhost/dz32/uc_server/avatar.php?uid=0&size=small",
+        "groupid": "7",
+        "formhash": "aa2a5531",
+        "ismoderator": null,
+        "readaccess": "1",
+        "notice": {
+            "newpush": "0",
+            "newpm": "0",
+            "newprompt": "0",
+            "newmypost": "0"
+        },
+        "list": null,
+        "perpage": null,
+        "count": null
+    },
+    "Message": {
+        "messageval": "login_before_enter_home//1",
+        "messagestr": "请先登录后才能继续浏览"
     }
 }
 ```
