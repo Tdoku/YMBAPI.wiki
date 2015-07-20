@@ -1,8 +1,8 @@
 #版块列表
-## api/mobile/index.php?mobile=no&version=1&module=forumindex
+##index.php?version=1&module=forumindex
 
 ###Request
-```python
+```php
 无
 ```
 ###Response
@@ -112,9 +112,9 @@
         },
         "catlist": [  //论坛分区列表
             {
-                "fid": "1",
-                "name": "Discuz!",
-                "forums": [  //下属论坛id
+                "fid": "1",  //分区fid
+                "name": "Discuz!",  //分区名称
+                "forums": [  //下属论坛fid
                     "2",
                     "36",
                     "37"
@@ -131,8 +131,8 @@
         ],
         "forumlist": [  //论坛列表
             {
-                "fid": "2",
-                "name": "默认版块",
+                "fid": "2",          //论坛fid
+                "name": "默认版块",   //论坛名称
                 "threads": "2",    //帖子数
                 "posts": "3",      //回复数
                 "todayposts": "0"  //今日发帖数
@@ -169,3 +169,6 @@
     }
 }
 ```
+
+Note:
+引用 api/mobile/index.php?mobile=no&version=1&module=forumindex
