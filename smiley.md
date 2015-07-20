@@ -1,5 +1,5 @@
 #论坛表情列表
-## api/mobile/index.php?mobile=no&version=1&module=smiley
+## index.php?module=smiley
 
 ###Response
 ```json
