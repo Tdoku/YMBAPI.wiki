@@ -1,5 +1,5 @@
 #用户登录 
-##index.php?version=1&module=login
+##index.php?module=login
 
 ###Request 请求参数（Method：POST）
 ```python
