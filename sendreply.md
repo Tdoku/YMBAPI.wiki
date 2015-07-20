@@ -1,5 +1,5 @@
 #发表回复
-## index.php?version=1&module=sendreply
+## index.php?module=sendreply
 
 ###Request请求参数（Method：POST）
 ```php
