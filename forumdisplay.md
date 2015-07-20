@@ -1,5 +1,5 @@
 #论坛帖子列表
-##index.php?version=1&module=forumdisplay
+##index.php?module=forumdisplay
 
 ###Request请求参数（Method：POST）
 ```php
