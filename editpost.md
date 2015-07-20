@@ -1,11 +1,11 @@
-@文字内容编码需要转换utf8->gbk
-### api/mobile/index.php?mobile=no&version=2&module=modcp&action=edit&editsubmit=yes
+#编辑帖子/ 编辑回复
+## index.php?module=modcp
 
 ###Request请求参数（Method：POST）
 ```php
 fid int 论坛id（必填）
 tid int 帖子id（必填）
-pid int 回复id （必填）
+pid int 回复id（必填）
 formhash	 string formhash （必填）
 subject	string 帖子标题 （发帖时必填）
 message	string 帖子正文 （必填）
@@ -47,5 +47,19 @@ message	string 帖子正文 （必填）
         "messageval": "post_edit_nopermission",
         "messagestr": "抱歉，您没有权限编辑他人发表的帖子"
     }
+    "Message": {
+        "messageval": "thread_nonexistence",
+        "messagestr": "抱歉，指定的主题不存在或已被删除或正在被审核"
+    }
+    "Message": {
+        "messageval": "post_nonexistence",
+        "messagestr": "帖子不存在"
+    }
+    "Message": {
+        "messageval": "post_sm_isnull",
+        "messagestr": "抱歉，您尚未输入标题或内容"
+    }
 ```
 
+Note
+引用 api/mobile/index.php?mobile=no&version=2&module=modcp&action=edit&editsubmit=yes
