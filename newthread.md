@@ -1,12 +1,12 @@
-@附件上传
 #发表主题
-## api/mobile/index.php?mobile=no&version=1&module=newthread&topicsubmit=yes 
+## index.php?version=1&module=newthread
+
 ###Request请求参数（Method：POST）
-```python
-subject string 帖子标题
-message string 帖子正文
-fid int 论坛id
-formhash string formhash，具体值在每个接口中都有返回
+```php
+subject string 帖子标题 （必填）
+message string 帖子正文（必填）
+fid int 论坛fid（必填）
+formhash string formhash，具体值在每个接口中都有返回（必填）
 typeid int 分类id，部分论坛必填。具体见forumdisplay接口Variables->threadtypes->required设定值
 ```
 ###Response【发表成功】
@@ -71,3 +71,6 @@ typeid int 分类id，部分论坛必填。具体见forumdisplay接口Variables-
     }
 }
 ```
+
+Note
+引用 api/mobile/index.php?mobile=no&version=1&module=newthread&topicsubmit=yes 
