@@ -4,21 +4,25 @@
 * 论坛帖子列表  [forumdisplay](forumdisplay)
 * 帖子详情  [viewthread](viewthread)
 
-* 发表主题  [newthread【toFix】](newthread【toFix】)
-* 发表回复  [sendreply【toFix】](sendreply【toFix】)
-* 编辑帖子/ 编辑回复  [editpost【toFix】](editpost【toFix】)
-* 删除帖子/删除回复  [delpost](delpost)
+* 发表主题  [newthread【toFix 附件参数，中文编码】](newthread)
+* 发表回复  [sendreply【toFix 附件参数，中文编码】](sendreply)
+* 编辑帖子/编辑回复  [modcp【toFix 附件参数，中文编码】](editpost)
+* 删除帖子/删除回复  [modcp/delete=1](delpost)
 
-* 收藏列表 [myfavthread](myfavthread)
-* 添加收藏 [addfav](addfav)
-* 删除收藏 [delfav](delfav)
+* 论坛收藏列表 [myfavforum](myfav)
+* 帖子收藏列表 [myfavthread](myfav)
+* 添加收藏论坛 [favforum](addfav)
+* 添加收藏帖子 [favthread](addfav)
+* 删除收藏论坛 [favforum](delfav)
+* 删除收藏帖子 [favthread](delfav)
 
-* 消息列表 [PM列表](PM列表)
+* 个人消息列表 [mypm](pm)
+* 公共消息列表 [publicpm](pm)
 * 交谈记录列表 [PM Detail](PM Detail)
-* 发PM [发PM](发PM)
-* 删除PM [删除PM](删除PM)
+* 发送消息 [sendpm【toFix中文编码】](sendpm)
+* 删除消息 [sendpm](deletepm)
 
-* 个人中心  [个人信息](个人信息)
+* 个人中心  [profile](profile)
 * 用户登录  [login](login)
 
 ###其他
