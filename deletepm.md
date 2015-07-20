@@ -1,11 +1,10 @@
 #删除PM
-## api/mobile/index.php?mobile=no&version=1&module=sendpm&op=delete&formhash={formhash}&deletepm_pmid[]={pmid}
-
-//source/plugin/mobile/api/1/sendpm.php Line16 ：$_GET['op'] = isset($_GET['op'])?$_GET['op']: 'send';
+## index.php?module=sendpm
 
 ```php
-pmid int 要删除的pmid
-formhash string formhash
+op string delete （必填）
+pmid int 要删除的pmid（必填）
+formhash string formhash（必填）
 ```
 
 ```json
@@ -38,8 +37,10 @@ formhash string formhash
 }
 ```
 ```json
-    "Message": {  //pmid = -12
+    "Message": {
         "messageval": "this_message_could_note_be_option",
         "messagestr": "抱歉，您的操作有误"
     }
 ```
+Note
+引用 api/mobile/index.php?mobile=no&version=1&module=sendpm&op=delete&formhash={formhash}&deletepm_pmid[]={pmid}
