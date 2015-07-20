@@ -1,5 +1,5 @@
 #发表主题
-## index.php?version=1&module=newthread
+## index.php?module=newthread
 
 ###Request请求参数（Method：POST）
 ```php
