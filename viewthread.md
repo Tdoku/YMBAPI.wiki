@@ -1,5 +1,5 @@
 #帖子详情
-##index.php?version=1&module=viewthread
+##index.php?module=viewthread
 
 ###Request请求参数（Method：POST）
 ```php
