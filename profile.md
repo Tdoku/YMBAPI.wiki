@@ -1,8 +1,8 @@
 #个人信息
-## api/mobile/index.php?mobile=no&version=1&module=profile
+## index.php?module=profile
 
 ###Request
-```python
+```php
 无
 ```
 ###Response
