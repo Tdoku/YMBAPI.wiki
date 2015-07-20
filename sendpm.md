@@ -1,15 +1,14 @@
-#发PM
-## api/mobile/index.php?mobile=no&version=1&module=sendpm&pmsubmit=yes
+#发送消息
+## index.php?module=sendpm
 
-##Request（Method：POST）
+###Request请求参数（Method：POST）
 ```php
-touid int  接受者uid
-message	string 消息内容
-formhash	 string formhash
+touid int  接受者uid （必填）
+message	string 消息内容 （必填）
+formhash	 string formhash （必填）
 ```
 
-
-##Response
+###Response
 ```json
 {
     "Version": "1",
@@ -58,3 +57,5 @@ formhash	 string formhash
         "messagestr": "两次发送短消息太快，请稍候再发送"
     }
 ```
+Note
+引用 api/mobile/index.php?mobile=no&version=1&module=sendpm&pmsubmit=yes
