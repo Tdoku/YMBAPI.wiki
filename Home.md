@@ -26,7 +26,7 @@
 * 用户登录  [login](login)
 
 ###其他
-* 论坛表情列表 [论坛表情列表](论坛表情列表)
+* 论坛表情列表 [smiley](smiley)
 * 用户头像URL规则 [avatar](avatar)
 * 上传附件 todo
 * 下载附件 todo
