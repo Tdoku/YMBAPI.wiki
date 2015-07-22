@@ -1,9 +1,9 @@
 #个人信息
-## index.php?module=profile
+## index.php
 
-###Request
+###Request请求参数（Method：POST）
 ```php
-无
+module string profile（必填）
 ```
 ###Response
 ```json
