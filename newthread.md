@@ -1,8 +1,10 @@
 #发表主题
-## index.php?module=newthread
+## index.php
 
 ###Request请求参数（Method：POST）
 ```php
+module string newthread（必填）
+
 subject string 帖子标题 （必填）
 message string 帖子正文（必填）
 fid int 论坛fid（必填）
