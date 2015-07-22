@@ -1,11 +1,18 @@
 #收藏论坛 
-## index.php?module=favforum
+## index.php
+```php
+module string favforum（必填）
+
+id int 论坛/帖子id（必填）
+formhash string formhash （必填）
+```
 
 #收藏帖子 
-## index.php?module=favthread
-
+## index.php
 ###Request请求参数（Method：POST）
 ```php
+module string favthread（必填）
+
 id int 论坛/帖子id（必填）
 formhash string formhash （必填）
 ```
