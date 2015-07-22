@@ -13,6 +13,7 @@ formhash	 string formhash（必填）
 ```
 
 ###Response
+```json
 {
     "Version": "2",
     "Charset": "GBK",
