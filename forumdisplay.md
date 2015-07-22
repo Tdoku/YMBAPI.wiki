@@ -1,8 +1,10 @@
 #论坛帖子列表
-##index.php?module=forumdisplay
+##index.php
 
 ###Request请求参数（Method：POST）
 ```php
+module string forumdisplay（必填）
+
 fid int 论坛id （必填）
 page int 页码 （默认=1）
 tpp int 每页显示帖子数（默认=10）
