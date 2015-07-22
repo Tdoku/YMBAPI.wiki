@@ -1,8 +1,10 @@
 #用户登录 
-##index.php?module=login
+##index.php
 
 ###Request 请求参数（Method：POST）
-```python
+```php
+module string login（必填）
+
 username  string 用户名
 password  string 密码
 questionid int 安全问题ID (没有可不传）
