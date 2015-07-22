@@ -1,9 +1,9 @@
 #版块列表
-##index.php?module=forumindex
+## index.php
 
-###Request
+###Request请求参数（Method：POST）
 ```php
-无
+module string forumindex （必填）
 ```
 ###Response
 ```json
