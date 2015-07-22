@@ -1,5 +1,9 @@
 #论坛表情列表
-## index.php?module=smiley
+## index.php
+###Request请求参数（Method：POST）
+```php
+module string smiley（必填）
+```
 
 ###Response
 ```json
