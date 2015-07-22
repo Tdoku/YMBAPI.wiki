@@ -1,8 +1,10 @@
 #编辑帖子/ 编辑回复
-## index.php?module=modcp
+## index.php
 
 ###Request请求参数（Method：POST）
 ```php
+module string modcp（必填）
+
 fid int 论坛id（必填）
 tid int 帖子id（必填）
 pid int 回复id（必填）
