@@ -1,10 +1,18 @@
 #帖子收藏列表
-## index.php?module=myfavthread
-#论坛收藏列表
-## index.php?module=myfavforum
-
+## index.php
 ###Request请求参数（Method：POST）
 ```php
+module string myfavthread（必填）
+
+page int 页码 （默认=1）
+```
+
+#论坛收藏列表
+## index.php
+###Request请求参数（Method：POST）
+```php
+module string myfavforum（必填）
+
 page int 页码 （默认=1）
 ```
 ###Response
