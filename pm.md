@@ -1,11 +1,18 @@
 #个人消息列表
-## index.php?module=mypm
-
-#公共消息列表 
-## index.php?module=publicpm
-
+## index.php
 ###Request请求参数（Method：POST）
 ```php
+module string mypm（必填）
+
+page int 页码（默认=1）
+```
+
+#公共消息列表 
+## index.php
+###Request请求参数（Method：POST）
+```php
+module string publicpm（必填）
+
 page int 页码（默认=1）
 ```
 
