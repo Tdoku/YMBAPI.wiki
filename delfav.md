@@ -1,11 +1,19 @@
 #删除帖子收藏 
-## index.php?module=favthread
+## index.php
+```php
+module string favthread（必填）
+
+op string delete （必填）
+favid int 收藏id （必填）
+formhash string formhash （必填）
+```
 
 #删除论坛收藏 
-## index.php?module=favforum
-
+## index.php
 ###Request请求参数（Method：POST）
 ```php
+module string favforum（必填）
+
 op string delete （必填）
 favid int 收藏id （必填）
 formhash string formhash （必填）
