@@ -1,8 +1,10 @@
 #帖子详情
-##index.php?module=viewthread
+##index.php
 
 ###Request请求参数（Method：POST）
 ```php
+module string viewthread（必填）
+
 tid int 帖子id （必填）
 page int 页码 （默认＝1）
 ppp int 每页显示帖子数 （默认＝10）
