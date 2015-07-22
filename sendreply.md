@@ -1,8 +1,10 @@
 #发表回复
-## index.php?module=sendreply
+## index.php
 
 ###Request请求参数（Method：POST）
 ```php
+module string sendreply（必填）
+
 subject string 回复标题，可以不填
 message string 回复正文
 tid  帖子id （必填）
