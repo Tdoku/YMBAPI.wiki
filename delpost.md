@@ -1,8 +1,10 @@
 #删除帖子/删除回复
-## index.php?module=modcp
+## index.php
 
 ###Request请求参数（Method：POST）
 ```php
+module string modcp（必填）
+
 delete int 值＝1 （必填）
 fid int 帖子id（必填）
 pid int 回复id（必填）
