@@ -1,26 +1,29 @@
-@todo：返回要统计总人数+分页+用户头像+个人简介；无返回结果时result=null(?)
+#根据用户坐标返回附近的人。传入经纬度坐标时，根据经纬度坐标搜索附近的人；未传入坐标时，根据历史坐标搜索。
+## index.php
 
-###根据用户坐标返回附近的人 plugin.php?id=ymb_api&module=get&lat={lat}&lon={lon}
+###Request请求参数（Method：POST）
+```php
+module string lbs（必填）
+sousa string get（必填）
 
-###Request请求参数（Method：GET）
-```python
-lat float 维度（必填）
-lon float 经度（必填）
+page int 页码
+lat float 维度
+lon float 经度
 ```
 ###Response
 ```json
 {
-    "Version": null,
+    "Version": "1",
     "Charset": "GBK",
     "Variables": {
         "cookiepre": "ood9_2132_",
-        "auth": "e3daqj0Xq4aUjXX5m9+zemDuRYZbN3e89TL5iBx+caMBakkDg3cwGo01+/eR/GPZrSxzp8q2eEuWP2FDjcSn",
-        "saltkey": "U5yrzT24",
+        "auth": "0f99xsrTxpWjj8KZJ4mmD1UqB0eqLHtFy9iRWuMdbM/yg46mi844T0VbvWGxyRZfHR/uGEZFDJ6GaIrMSECP",
+        "saltkey": "qdkSCFNn",
         "member_uid": "1",
         "member_username": "admin",
         "member_avatar": "http://localhost/dz32/uc_server/avatar.php?uid=1&size=small",
         "groupid": "1",
-        "formhash": "e3e35319",
+        "formhash": "f1511567",
         "ismoderator": null,
         "readaccess": "200",
         "notice": {
@@ -29,17 +32,21 @@ lon float 经度（必填）
             "newprompt": "0",
             "newmypost": "0"
         },
-        "error_status": "0",
+        "pageinfo": {
+            "currPage": "1",
+            "totalPage": "1",
+            "totalRec": "8"
+        },
         "result": [
             {
-                "uid": "123345",
+                "uid": "186101",
                 "username": "定春",
-                "distance": "18.24 KM"
+                "distance": "4.63 KM"
             },
             {
-                "uid": "223345",
+                "uid": "35066",
                 "username": "神乐",
-                "distance": "38.59 KM"
+                "distance": "5.52 KM"
             }
         ]
     }
@@ -48,29 +55,9 @@ lon float 经度（必填）
 ###Response【错误提示】
 ```json
 {
-    "Version": null,
-    "Charset": "GBK",
-    "Variables": {
-        "cookiepre": "EeqY_2132_",
-        "auth": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-        "saltkey": "Bpg09NWD",
-        "member_uid": "12345",
-        "member_username": "ムギ師匠",
-        "member_avatar": "http://localhost/uc_server/data/avatar/000/13/53/86_avatar_small.jpg",
-        "groupid": "1",
-        "formhash": "7e98fbc5",
-        "ismoderator": null,
-        "readaccess": "255",
-        "notice": {
-            "newpush": "0",
-            "newpm": "0",
-            "newprompt": "0",
-            "newmypost": "0"
-        },
-        "result": {
-            "error_status": "1",
-            "result": "user_gender_not_set"
-        }
-    }
+    "error": "user_gender_not_set"  //用户性别未设置
 }
 ```
+
+Note
+引用 plugin.php?id=ymb_api&module=get&lat={lat}&lon={lon}
