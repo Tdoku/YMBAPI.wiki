@@ -8,6 +8,8 @@ module string viewthread（必填）
 tid int 帖子id （必填）
 page int 页码 （默认＝1）
 ppp int 每页显示帖子数 （默认＝10）
+
+authorid int 要查看作者的uid
 ```
 ###Response
 ```json
