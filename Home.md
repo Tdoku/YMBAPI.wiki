@@ -1,4 +1,4 @@
-* 热门  [hotthread【toFix】](hotthread)
+* 热门  [hot](hot)
 
 ***
 
