@@ -2,7 +2,7 @@
 ##  index.php
 
 ###Request
-```python
+```php
 module string hot（必填）
 ```
 ###Response
