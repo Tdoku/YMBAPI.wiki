@@ -32,8 +32,8 @@ module string hot（必填）
                 "id": "214758",
                 "title": "312312",
                 "url": "forum.php?mod=viewthread&tid=214758",
-                "pic": "forum/201410/12/014206bfn72zprnnsnn2hb.jpg",
-                "thumbpath": "block/3a/3a24018db802c02ee242a9d99d2664f5.jpg",
+                "pic": "forum/201410/12/014206bfn72zprnnsnn2hb.jpg",  //附件原图，图片完整路径为 域名+data/attachment/+pic。如http://www.yamibo.com/data/attachment/forum/201410/12/014206bfn72zprnnsnn2hb.jpg
+                "thumbpath": "block/3a/3a24018db802c02ee242a9d99d2664f5.jpg", //附件按banner尺寸截取后的图片。完整路径为 域名+data/attachment/+pic。
                 "fulltitle": "312312",
                 "author": "admin",
                 "authorid": "8",
