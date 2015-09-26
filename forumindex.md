@@ -135,35 +135,40 @@ module string forumindex （必填）
                 "name": "默认版块",   //论坛名称
                 "threads": "2",    //帖子数
                 "posts": "3",      //回复数
-                "todayposts": "0"  //今日发帖数
+                "todayposts": "0",   //今日发帖数
+                "description": "请不要在莉莉安女子学院里狂奔……你给我站住！！"  //论坛说明
             },
             {
                 "fid": "36",
                 "name": "forum2",
                 "threads": "0",
                 "posts": "0",
-                "todayposts": "0"
+                "todayposts": "0",
+                "description": "xxxx"
             },
             {
                 "fid": "37",
                 "name": "forum3",
                 "threads": "0",
                 "posts": "0",
-                "todayposts": "0"
+                "todayposts": "0",
+                "description": "xxxx"
             },
             {
                 "fid": "39",
                 "name": "forum2-1",
                 "threads": "0",
                 "posts": "0",
-                "todayposts": "0"
+                "todayposts": "0",
+                "description": "xxxx"
             },
             {
                 "fid": "40",
                 "name": "forum2-2",
                 "threads": "0",
                 "posts": "0",
-                "todayposts": "0"
+                "todayposts": "0",
+                "description": "xxxx"
             }
         ]
     }
