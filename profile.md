@@ -39,7 +39,7 @@ module string profile（必填）
             "groupexpiry": "0",
             "extgroupids": "",
             "regdate": "2015-5-29 23:01",
-            "credits": "2",
+            "credits": "2",  //积分
             "notifysound": "0",
             "timeoffset": "9999",
             "newpm": "0",
@@ -122,7 +122,7 @@ module string profile（必填）
             "groups": "",
             "attentiongroup": "",
             "realname": "",
-            "gender": "0",
+            "gender": "0", //0=保密；1=男；2=女
             "birthyear": "0",
             "birthmonth": "0",
             "birthday": "0",
