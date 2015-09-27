@@ -49,7 +49,7 @@ page int 页码 （默认=1）
                 "spaceuid": "0",        
                 "title": "【Vocaloid】【巡初】Never Alone.（10.18更新第九章/67L）", //帖子标题
                 "description": "",      
-                "dateline": "1350915733",   //收藏时间
+                "dateline": "1350915733",   //收藏时间（待修改为格式化后的内容）
                 "icon": "<img src=\"static/image/feed/thread.gif\" alt=\"thread\" class=\"t\" /> ",
                 "url": "forum.php?mod=viewthread&tid=169948", 
                 "replies": "152",       //帖子回复数
