@@ -1,4 +1,6 @@
 #删除帖子收藏 
+source/include/spacecp/spacecp_favorite
+L46,edited
 ## index.php
 ```php
 module string favthread（必填）
