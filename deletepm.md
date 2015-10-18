@@ -1,9 +1,17 @@
 #删除PM
 ## index.php?module=sendpm
 
+###删除指定消息
 ```php
 op string delete （必填）
 pmid int 要删除的pmid（必填）
+formhash string formhash（必填）
+```
+
+###删除对话列表
+```php
+op string delete （必填）
+touid int 要删除的对话列表的touid（必填）
 formhash string formhash（必填）
 ```
 
