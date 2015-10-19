@@ -1,20 +1,35 @@
 #删除PM
-## index.php?module=sendpm
-
-###删除指定消息
+#删除指定个人消息
+## index.php
+###Request请求参数（Method：POST）
 ```php
+module string sendpm （必填）
 op string delete （必填）
 pmid int 要删除的pmid（必填）
 formhash string formhash（必填）
 ```
 
-###删除对话列表
+#删除指定公共消息
+## index.php
+###Request请求参数（Method：POST）
 ```php
+module string sendpm （必填）
+op string delete （必填）
+gpmid int 要删除的pmid（必填）
+formhash string formhash（必填）
+```
+
+#删除个人消息对话列表
+## index.php
+###Request请求参数（Method：POST）
+```php
+module string sendpm （必填）
 op string delete （必填）
 touid int 要删除的对话列表的touid（必填）
 formhash string formhash（必填）
 ```
 
+##Response
 ```json
 {
     "Version": "1",
