@@ -1,4 +1,4 @@
-#消息对话列表
+#个人消息对话列表
 ## index.php
 ###Request请求参数（Method：POST）
 ```php
