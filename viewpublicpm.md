@@ -45,3 +45,7 @@ pmid int pmid（必填）
     }
 }
 ````
+
+source/include/space/space_pm.php
+L 120 Add $grouppms  = array($grouppm);
+source/plugin/mobile/api/1/publicpm.php 
