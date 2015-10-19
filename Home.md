@@ -26,7 +26,8 @@
 
 * 个人消息列表 [mypm](pm)
 * 公共消息列表 [publicpm](pm)
-* 消息对话列表 [viewmypm](viewmypm)
+* 个人消息对话列表 [viewmypm](viewmypm)
+* 公共消息对话列表 [viewpublicpm](viewpublicpm)
 * 发送消息 [sendpm【toFix中文编码】](sendpm)
 * 删除消息 [sendpm](deletepm)
 
