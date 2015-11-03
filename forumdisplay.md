@@ -185,3 +185,7 @@ api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost
 
 分类浏览
 api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}**&filter=typeid&typeid={typeid}**
+
+Note：
+返回增加typeid
+source/plugin/mobile/api/1/forumdisplay.php L47增加typeid
