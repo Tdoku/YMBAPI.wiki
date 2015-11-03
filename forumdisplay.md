@@ -55,6 +55,7 @@ typeid int 帖子分类id
         "forum_threadlist": [  //帖子列表
             {
                 "tid": "162019",  //帖子id
+                "typeid":"1",  //主题分类id
                 "readperm": "0",  //阅读权限
                 "author": "melly",  //帖子作者用户名
                 "authorid": "956",  //帖子作者uid
@@ -71,6 +72,7 @@ typeid int 帖子分类id
             },
             {
                 "tid": "214767",
+                "typeid":"2",
                 "readperm": "0",
                 "author": "yun82010",
                 "authorid": "131747",
@@ -87,6 +89,7 @@ typeid int 帖子分类id
             },
             {
                 "tid": "214766",
+                "typeid":"0",
                 "readperm": "0",
                 "author": "yun82010",
                 "authorid": "131747",
