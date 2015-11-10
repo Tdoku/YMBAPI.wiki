@@ -190,5 +190,8 @@ api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost
 api/mobile/index.php?mobile=no&version=1&module=forumdisplay&submodule=checkpost&orderby=dblastpost&fid={fid}&page={page}&tpp={pageSize}**&filter=typeid&typeid={typeid}**
 
 Note：
-返回增加typeid
+*返回增加typeid
 source/plugin/mobile/api/1/forumdisplay.php L47增加typeid
+*typeid list debug
+source/module/forum/forum_forumdisplay.php  L378
+if(!IN_MOBILE)     $query_string = substr($query_string, (strpos($query_string, "&") + 1));
