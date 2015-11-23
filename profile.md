@@ -4,6 +4,8 @@
 ###Request请求参数（Method：POST）
 ```php
 module string profile（必填）
+
+uid int 要查看的用户的uid
 ```
 ###Response
 ```json
