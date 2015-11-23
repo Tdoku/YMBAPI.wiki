@@ -9,7 +9,8 @@ fid int 论坛id （必填）
 page int 页码 （默认=1）
 tpp int 每页显示帖子数（默认=10）
 filter string digest=精华/typeid=帖子分类
-typeid int 帖子分类id
+typeid int 帖子分类id : filter=typeid&typeid={typeid}
+digest int 1 筛选精华帖时需要带此参数 : filter=digest&digest=1
 ```
 ###Response
 ```json
