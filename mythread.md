@@ -1,10 +1,13 @@
 #我的帖子
-## index.php
+##index.php
 ###Request请求参数（Method：POST）
+
 ```php
 module string mythread （必填）
 
+type string thread  （必填）
 page int 页码
+ppt int 每页显示条数（默认=10条）
 ```
 
 ###Response
@@ -98,7 +101,7 @@ page int 页码
                 "price": "0",
                 "author": "admin",
                 "authorid": "1",
-                "subject": "1223123123123",
+                "subject": "我的帖子标题",
                 "dateline": "2015-7-7",
                 "lastpost": "7&nbsp;天前",
                 "lastposter": "admin",
