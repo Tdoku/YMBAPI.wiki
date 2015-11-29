@@ -50,7 +50,7 @@
 
 ***
 * 我的帖子 [mythread](mythread)
-* 我的回复 todo
+* 我的回复 [myreply](myreply)
 
 ***
 
