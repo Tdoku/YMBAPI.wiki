@@ -107,3 +107,6 @@ page int 页码 （默认=1）
     }
 }
 ```
+
+##/test/source/plugin/mobile/api/1
+L37 $list[$key]['dateline'] = dgmdate($list[$key]['dateline'] , 'dt');
