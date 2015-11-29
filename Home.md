@@ -16,7 +16,7 @@
 ***
 
 * 论坛收藏列表 [myfavforum](myfav)
-* 帖子收藏列表 [myfavthread［toFix 日期格式］](myfav)
+* 帖子收藏列表 [myfavthread(myfav)
 * 添加收藏论坛 [favforum](addfav)
 * 添加收藏帖子 [favthread](addfav)
 * 删除收藏论坛 [favforum](delfav)
