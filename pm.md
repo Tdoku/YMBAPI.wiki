@@ -119,6 +119,11 @@ page int 页码（默认=1）
     }
 }
 ````
+＃/source/plugin/mobile/api/1/publicpm.php L26
+$offset = ($GLOBALS['page'] -1)*$GLOBALS['perpage'];
+$gpms = array_slice($GLOBALS['grouppms'], $offset, $GLOBALS['perpage']);
+L29
+'list' => mobile_core::getvalues($gpms, array('/^\d+$/'), array('id', 'authorid', 'author', 'dateline', 'message')),
 
 Note
 引用 api/mobile/index.php?mobile=no&version=1&module=mypm&page={page}
