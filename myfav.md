@@ -108,5 +108,5 @@ page int 页码 （默认=1）
 }
 ```
 
-##/test/source/plugin/mobile/api/1
+##/test/source/plugin/mobile/api/1/myfavthread.php
 L37 $list[$key]['dateline'] = dgmdate($list[$key]['dateline'] , 'dt');
