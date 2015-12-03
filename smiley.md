@@ -49,3 +49,6 @@ module string smiley（必填）
     }
 }
 ```
+
+source/plugin/mobile/api/1/smiley.php
+只保留default分组的表情
