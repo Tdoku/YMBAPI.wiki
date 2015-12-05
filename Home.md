@@ -59,3 +59,6 @@
 * 删除位置信息 [nb_del](nb_del)
 * 日志列表 [blog_list](blog_list)
 * 日志内容 [blog_detail](blog_detail)
+
+***
+* 版本更新  [update](update)
