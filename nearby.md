@@ -41,11 +41,13 @@ lon float 经度
             {
                 "uid": "186101",
                 "username": "定春",
+                "gender": "1",    //性别：0=未设置, 1=男, 2=女（
                 "distance": "4.63 KM"
             },
             {
                 "uid": "35066",
                 "username": "神乐",
+                "gender": "2",
                 "distance": "5.52 KM"
             }
         ]
